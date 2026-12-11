@@ -1,4 +1,4 @@
 # awesome-freebsd-theme
 FreeBSD theme for awesome window manager
 
-<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/82b6d481-56b5-416f-a07b-be13aefd4f78" />
+<img width="2560" height="1440" alt="image" src="https://github.com/user-attachments/assets/9b4f7c01-5538-468c-a738-90f937734021" />
