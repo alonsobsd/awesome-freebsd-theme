@@ -8,7 +8,7 @@ local volume = {}
 -- Define general variables
 local STEP = 5
 local MAX_VOLUME = 150
-local MIXER_APP = "pavucontrol-qt"
+local MIXER_APP = volume_mixer
 local CLICK_DELAY = 0.25
 
 -- Define theme variables
