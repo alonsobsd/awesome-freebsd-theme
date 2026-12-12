@@ -34,7 +34,7 @@ awful.widget.watch(
             and battery >= 0
             and battery <= 100 then
 
-            if battery < 18 then
+            if battery < battery_percentage_alert then
                  send_notification(
                     "The battery level is low",
                     battery .. "%",
