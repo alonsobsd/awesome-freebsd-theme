@@ -91,12 +91,15 @@ keyboard_variant = "altgr-intl"
 modkey = "Mod4"
 
 battery_polling_interval = 30
+battery_percentage_alert = 18
 cpu_polling_interval = 3
 ram_polling_interval = 5
 
 video_output = "DP-1"
 video_mode = "2560x1440"
 video_rate = "120"
+
+volume_mixer = "pavucontrol-qt"
 
 terminal = "qterminal"
 theme = "freebsd/theme.lua"
@@ -105,6 +108,15 @@ beautiful.init(gears.filesystem.get_themes_dir() .. theme)
 beautiful.useless_gap = 10
 beautiful.wallpaper = gears.filesystem.get_themes_dir() .. "freebsd/wallpapers/freebsd-dark-" .. video_mode .. ".png"
 beautiful.freebsd_icon = gears.filesystem.get_themes_dir() .. "freebsd/icons/freebsd-red.svg"
+
+-- {{ Black logo
+-- beautiful.freebsd_icon = gears.filesystem.get_themes_dir() .. "freebsd/icons/freebsd-black.svg"
+-- beautiful.launcher_bg        = "#DCDCD0"
+-- beautiful.launcher_fg        = "#3F3F3F"
+-- {{ White logo
+-- beautiful.freebsd_icon = gears.filesystem.get_themes_dir() .. "freebsd/icons/freebsd-white.svg"
+-- beautiful.launcher_bg        = "#3F3F3F"
+-- beautiful.launcher_fg        = "#DCDCD0"
 
 -- {{{ Notify window and function
 naughty.config.defaults.timeout = 5
