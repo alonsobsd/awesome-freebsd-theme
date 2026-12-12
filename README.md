@@ -10,7 +10,7 @@ FreeBSD theme for awesome window manager
 # cp -rf config/awesome ~/.config/
 ```
 ## Theme notes
-The theme includes FreeBSD wallpapers and icons. They can changed from **~/.config/awesome/rc.lua** configuration file.
+The theme includes FreeBSD wallpapers and icons. They can be changed from **~/.config/awesome/rc.lua** configuration file.
 
 ## Config notes
 Configuration directory includes some basic widgets like battery.lua, brightness.lua, cpu.lua, launcher.lua, ram.lua and vol.lua. Additional, a custom.lua file is used to define keyboard shortcuts. Take a look into **~/.config/awesome/keys/custom.lua**
