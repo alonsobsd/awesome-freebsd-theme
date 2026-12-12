@@ -104,6 +104,7 @@ theme = "freebsd/theme.lua"
 beautiful.init(gears.filesystem.get_themes_dir() .. theme)
 beautiful.useless_gap = 10
 beautiful.wallpaper = gears.filesystem.get_themes_dir() .. "freebsd/wallpapers/freebsd-dark-" .. video_mode .. ".png"
+beautiful.freebsd_icon = gears.filesystem.get_themes_dir() .. "freebsd/icons/freebsd-red.svg"
 
 -- {{{ Notify window and function
 naughty.config.defaults.timeout = 5
